@@ -1,0 +1,46 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.menu{
+    width: 500px;
+    height: 500px;
+    border: 2px solid black;
+    display: flex;
+}
+.one{
+    height: 100px;
+    width: 100px;
+    background-color: red;
+    align-self: flex-start;
+}
+.two{
+    height: 100px;
+    width: 100px;
+    background-color: green;
+    align-self: flex-end;
+    margin: auto;
+    margin-bottom: 0px;
+    margin-left: -100px;
+}
+.three{
+    height: 100px;
+    width: 100px;
+    background-color: blue;
+    align-self: center;
+}
+.four{
+    height: 100px;
+    width: 100px;
+    background-color: yellow;
+    align-self: flex-start;
+    margin: auto;
+    margin-top: 0px;
+    margin-right: -100px;
+}
+.five{
+    height: 100px;
+    width: 100px;
+    background-color: orange;
+    align-self: flex-end;
+}
